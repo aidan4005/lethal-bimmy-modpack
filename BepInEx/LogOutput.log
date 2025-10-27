@@ -1,0 +1,2112 @@
+[Message:   BepInEx] BepInEx 5.4.21.0 - Lethal Company (20/10/2025 23:06:24)
+[Info   :   BepInEx] Running under Unity v2022.3.62.7762112
+[Info   :   BepInEx] CLR runtime version: 4.0.30319.42000
+[Info   :   BepInEx] Supports SRE: True
+[Info   :   BepInEx] System platform: Bits64, Windows
+[Message:   BepInEx] Preloader started
+[Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.Preloader 5.4.21.0]
+[Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.MonoMod.HookGenPatcher 1.2.1.0]
+[Info   :   BepInEx] Loaded 1 patcher method from [FixPluginTypesSerialization 1.0.0.0]
+[Info   :   BepInEx] Loaded 1 patcher method from [LethalLevelLoader.Patcher 1.0.0.0]
+[Info   :   BepInEx] 4 patcher plugins loaded
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :HookGenPatcher] Previous MMHOOK location found. Using that location to save instead.
+[Info   :HookGenPatcher] Already ran for this version, reusing that file.
+[Info   :FixPluginTypesSerialization] Running under Unity v2022.3.62
+[Info   :FixPluginTypesSerialization] Found offsets for current version, using them.
+[Info   :   BepInEx] Patching [UnityEngine.CoreModule] with [BepInEx.Chainloader]
+[Message:   BepInEx] Preloader finished
+[Message:   BepInEx] Chainloader ready
+[Message:   BepInEx] Chainloader started
+[Info   :   BepInEx] 14 plugins to load
+[Warning:   BepInEx] Plugin [JLL 1.9.9] targets a wrong version of BepInEx (5.4.22.0) and might not work until you update
+[Warning:   BepInEx] Plugin [JLLItemModule 1.3.5] targets a wrong version of BepInEx (5.4.22.0) and might not work until you update
+[Warning:   BepInEx] Plugin [ReviveCompany 1.4.0] targets a wrong version of BepInEx (5.4.22.0) and might not work until you update
+[Warning:   BepInEx] Plugin [WesleyMoonScripts 1.1.6] targets a wrong version of BepInEx (5.4.22.0) and might not work until you update
+[Info   :   BepInEx] Loading [Starlancer AI Fix 3.11.1]
+[Info   :Starlancer AI Fix] Starlancer AI Fix Online.
+[Info   :   BepInEx] Loading [Barber Fixes 1.3.0]
+[Debug  :Barber Fixes] Transpiler (ListenToMasterSurgeon): Allow when "listeningToMasterSurgeon" is already true
+[Debug  :Barber Fixes] Transpiler (ListenToMasterSurgeon): Don't destroy "musicAudio2" (causes NRE)
+[Debug  :Barber Fixes] Transpiler (SyncMasterClaySurgeonClientRpc): Don't add listener to "onHourChanged"
+[Debug  :Barber Fixes] Transpiler (SyncMasterClaySurgeonClientRpc): Use new "DanceClock"
+[Debug  :Barber Fixes] Transpiler (SyncMasterClaySurgeonClientRpc): Don't destroy "musicAudio2" (causes NRE)
+[Debug  :Barber Fixes] Transpiler (ClaySurgeonAI.OnDestroy): Don't remove listener from "onHourChanged"
+[Debug  :Barber Fixes] Transpiler (ClaySurgeonAI.OnDestroy): Use new "DanceClock"
+[Debug  :Barber Fixes] Transpiler (ClaySurgeonAI.OnCollideWithPlayer): Set cooldown for local client immediately
+[Info   :Barber Fixes] Barber Fixes v1.3.0 loaded
+[Info   :   BepInEx] Loading [ReservedItemSlotCore 2.0.53]
+[Info   :ReservedItemSlotCore-2.0.53] BindingConfigs
+[Info   :ReservedItemSlotCore-2.0.53] ReservedItemSlotCore loaded
+[Info   :   BepInEx] Loading [ReservedFlashlightSlot 2.0.10]
+[Info   :ReservedFlashlightSlot-2.0.10] BindingConfigs
+[Info   :ReservedItemSlotCore-2.0.53] Created ReservedItemSlotData for: flashlight. Slot priority: 200
+[Info   :ReservedFlashlightSlot-2.0.10] ReservedFlashlightSlot loaded
+[Info   :   BepInEx] Loading [MaxWasUnavailable.LethalModDataLib 1.2.2]
+[Debug  :MaxWasUnavailable.LethalModDataLib] Patching...
+[Debug  :MaxWasUnavailable.LethalModDataLib] Patched!
+[Info   :MaxWasUnavailable.LethalModDataLib] Plugin MaxWasUnavailable.LethalModDataLib is loaded!
+[Info   :   BepInEx] Loading [LethalLevelLoader 1.5.1]
+[Info   :LethalLevelLoader] LethalLevelLoader loaded!!
+[Info   :LethalLevelLoader] LethalBundleManger: Starting!
+[Info   :LethalLevelLoader] LethalBundleManger: Now Loading Bundles!
+[Info   :LethalLevelLoader] Config Level Set As: User
+[Info   :   BepInEx] Loading [JLL 1.9.9]
+[Info   :JacobG5.JLL] Skipping Netcode Class
+[Info   :JacobG5.JLL] Skipping Netcode Class
+[Info   :JacobG5.JLL] Netcode Successfully Patched!
+[Info   :JacobG5.JLL] JLL Logging Level set to: User
+[Info   :JacobG5.JLL] [User] Searching for Bundles and JSONs....
+[Info   :JacobG5.JLL] [User] Finished reading 0 files.
+[Info   :   BepInEx] Loading [JLLItemModule 1.3.5]
+[Info   :JacobG5.JLL] Netcode Successfully Patched!
+[Info   :   BepInEx] Loading [WesleyMoonScripts 1.1.6]
+[Info   :JacobG5.WesleyMoonScripts] Netcode Successfully Patched!
+[Info   :   BepInEx] Loading [LethalClunk 1.1.1]
+[Info   :LethalClunk] Plugin LethalClunk is loaded!
+[Info   :   BepInEx] Loading [Rolling Giant 2.6.0]
+[Info   :Rolling Giant] Config reloaded.
+[Message:Rolling Giant] Settings version is up to date (11 == 11)
+[Info   :Rolling Giant] Plugin RollingGiant is loaded!
+[Info   :   BepInEx] Loading [ReviveCompany 1.4.0]
+[Info   :   BepInEx] Loading [Helmet_Cameras 2.1.5]
+[Info   :Helmet_Cameras] Plugin Helmet_Cameras is loaded with version 2.1.5!
+[Info   :Helmet_Cameras] --------Helmet camera patch done.---------
+[Info   :   BepInEx] Loading [Skinwalker Mod 5.0.0]
+[Info   :RugbugRedfern.SkinwalkerMod] SKINWALKER MOD STARTING UP 5.0.0
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_BaboonHawk VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_Bracken VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_BunkerSpider VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_Centipede VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_CoilHead VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_EyelessDog VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_ForestGiant VALUE LOADED FROM CONFIG: [False]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_GhostGirl VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_GiantWorm VALUE LOADED FROM CONFIG: [False]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_HoardingBug VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_Hygrodere VALUE LOADED FROM CONFIG: [False]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_Jester VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_Masked VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_Nutcracker VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_SporeLizard VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_Thumper VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceEnabled_OtherEnemies VALUE LOADED FROM CONFIG: [True]
+[Info   :RugbugRedfern.SkinwalkerMod] VoiceLineFrequency VALUE LOADED FROM CONFIG: [1]
+[Info   :RugbugRedfern.SkinwalkerMod] Skinwalker Mod Object Initialized
+[Message:   BepInEx] Chainloader startup complete
+[Warning: Unity Log] dxgi: swapchain SetFullscreenState failed (887a0022).
+[Info   :LethalLevelLoader] kirimoon.lethalbundle Loaded (2.66s)!
+[Info   :LethalLevelLoader] ascensionmoon.lethalbundle Loaded (2.77s)!
+[Info   :LethalLevelLoader] nostalgiamoon.lethalbundle Loaded (2.82s)!
+[Info   :LethalLevelLoader] rowmoon.lethalbundle Loaded (2.85s)!
+[Info   :LethalLevelLoader] luamoon.lethalbundle Loaded (2.87s)!
+[Info   :LethalLevelLoader] taldormoon.lethalbundle Loaded (2.94s)!
+[Info   :LethalLevelLoader] dejectionmoon.lethalbundle Loaded (3.00s)!
+[Info   :ReservedFlashlightSlot-2.0.10] Initializing hotkeys.
+[Info   :LethalLevelLoader] nostalgiamoonscene.lethalbundle Loaded (9.47s)!
+[Info   :LethalLevelLoader] rowmoonscene.lethalbundle Loaded (9.47s)!
+[Info   :LethalLevelLoader] taldormoonscene.lethalbundle Loaded (9.47s)!
+[Info   :LethalLevelLoader] ascensionmoonscene.lethalbundle Loaded (9.47s)!
+[Info   :LethalLevelLoader] luamoonscene.lethalbundle Loaded (9.47s)!
+[Info   :LethalLevelLoader] kirimoonscene.lethalbundle Loaded (9.47s)!
+[Info   :LethalLevelLoader] dejectionmoonscene.lethalbundle Loaded (9.47s)!
+[Info   :LethalLevelLoader] Finished Processing Bundles!
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Ascensionmoon.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: ExtendedMod (Ascension)
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Dejectionmoon.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: ExtendedMod (Dejection)
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Kirimoon.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: ExtendedMod (Kiri)
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Luamoon.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: ExtendedMod (Lua)
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Nostalgiamoon.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: ExtendedMod (Nostalgia)
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Rowmoon.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: ExtendedMod (Row)
+[Info   :LethalLevelLoader] LethalBundleManger Recieved Group: Taldormoon.lethalbundle
+[Info   :LethalLevelLoader] Found ExtendedMod: ExtendedMod (Taldor)
+[Info   :JacobG5.JLL] [User] Successfully Registered 1 JLLMods and 0 LevelPropertyOverrides.
+[Info   :LethalLevelLoader] LethalBundleManger Finished Requested Load
+[Info   :LethalLevelLoader] Custom Content Processed. Unlocking Main Menu.
+[Warning: Unity Log] Failed to change display to ExclusiveFullscreen...reverting to FullscreenWindow
+[Info   :LethalLevelLoader] ascensionmoonscene.lethalbundle Unloaded (2.42s)
+[Info   :LethalLevelLoader] dejectionmoonscene.lethalbundle Unloaded (2.43s)
+[Info   :LethalLevelLoader] kirimoonscene.lethalbundle Unloaded (2.49s)
+[Info   :LethalLevelLoader] luamoonscene.lethalbundle Unloaded (2.51s)
+[Info   :LethalLevelLoader] nostalgiamoonscene.lethalbundle Unloaded (2.54s)
+[Info   :LethalLevelLoader] rowmoonscene.lethalbundle Unloaded (2.56s)
+[Info   :LethalLevelLoader] taldormoonscene.lethalbundle Unloaded (2.58s)
+[Warning: Unity Log] dxgi: swapchain SetFullscreenState failed (887a0022).
+[Warning: Unity Log] Failed to change display to ExclusiveFullscreen...reverting to FullscreenWindow
+[Info   : Unity Log] Saving changed settings
+[Info   : Unity Log] subcribing to steam callbacks
+[Info   :LethalLevelLoader] Registering Bundle Content!
+[Info   :LethalLevelLoader] Skipped Registering 0 NetworkObjects As They Were Already Registered.
+[Info   :MaxWasUnavailable.LethalModDataLib] Registering ModDataAttribute fields...
+[Info   :MaxWasUnavailable.LethalModDataLib] Hooking up save, load and delete events...
+[Info   :MaxWasUnavailable.LethalModDataLib] ModDataHandler initialised!
+[Debug  :MaxWasUnavailable.LethalModDataLib] Loading data from file LCGeneralSaveData.moddata with key MaxWasUnavailable.LethalModDataLib.LMDLVersion...
+[Debug  :MaxWasUnavailable.LethalModDataLib] LethalModDataLib version (1.2.2) matches last saved version (1.2.2).
+[Debug  :MaxWasUnavailable.LethalModDataLib] Saving data to file LCGeneralSaveData.moddata with key MaxWasUnavailable.LethalModDataLib.LMDLVersion...
+[Info   : Unity Log] Returning week num: 98
+[Info   : Unity Log] week num: 98
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] host button pressed
+[Info   : Unity Log] Returning week num: 98
+[Info   : Unity Log] AAAAAA
+[Info   : Unity Log] 1
+[Info   : Unity Log] 0
+[Info   : Unity Log] AAAAAA
+[Info   : Unity Log] 1
+[Info   : Unity Log] 1
+[Info   : Unity Log] AAAAAA
+[Info   : Unity Log] 1
+[Info   : Unity Log] 2
+[Info   : Unity Log] AAAAAA
+[Info   : Unity Log] 1
+[Info   : Unity Log] -1
+[Info   : Unity Log] Returning week num: 98
+[Info   : Unity Log] host button pressed
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Displaying menu message
+[Info   : Unity Log] Connection approval callback! Game version of client request: 
+[Info   : Unity Log] Joining client id: 0; Local/host client id: 0
+[Info   : Unity Log] Stopped connection approval callback, as the client in question was the host!
+[Warning: Unity Log] [Netcode] You cannot decline the host connection. The connection was automatically approved.
+[Info   : Unity Log] started host!
+[Info   : Unity Log] are we in a server?: True
+[Info   : Unity Log] Lobby has been created
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :LethalLevelLoader] LethalLevelLoaderNetworkManager Spawned.
+[Info   :LethalLevelLoader] LethalLevelLoader Loaded The Following ExtendedLevels:
+1. 41 Experimentation (Vanilla)
+2. 220 Assurance (Vanilla)
+3. 56 Vow (Vanilla)
+4. 71 Gordion (Vanilla)
+5. 61 March (Vanilla)
+6. 20 Adamance (Vanilla)
+7. 85 Rend (Vanilla)
+8. 7 Dine (Vanilla)
+9. 21 Offense (Vanilla)
+10. 8 Titan (Vanilla)
+11. 68 Artifice (Vanilla)
+12. 44 Liquidation (Vanilla)
+13. 5 Embrion (Vanilla)
+14. 84 Ascension (Custom)
+15. 13 Dejection (Custom)
+16. 42 Kiri (Custom)
+17. 01 Lua (Custom)
+18. 65 Nostalgia (Custom)
+19. 30 Row (Custom)
+20. 476 Taldor (Custom)
+
+[Info   :LethalLevelLoader] LethalLevelLoader Loaded The Following ExtendedDungeonFlows:
+1. Facility (Level1Flow) (Vanilla)
+2. Haunted Mansion (Level2Flow) (Vanilla)
+3. Facility (Level1FlowExtraLarge) (Vanilla)
+4. Facility (Level1Flow3Exits) (Vanilla)
+5. Mineshaft (Level3Flow) (Vanilla)
+
+[Debug  :MaxWasUnavailable.LethalModDataLib] Loading data from file LCSaveFile2.moddata with key LethalLevelLoader.LLLSaveFile.parityStepsTaken...
+[Debug  :MaxWasUnavailable.LethalModDataLib] Loading data from file LCSaveFile2.moddata with key LethalLevelLoader.LLLSaveFile.itemSaveData...
+[Debug  :MaxWasUnavailable.LethalModDataLib] Loading data from file LCSaveFile2.moddata with key LethalLevelLoader.LLLSaveFile.extendedLevelSaveData...
+[Debug  :MaxWasUnavailable.LethalModDataLib] Loading data from file LCSaveFile2.moddata with key LethalLevelLoader.LLLSaveFile.CurrentLevelName...
+[Info   :LethalLevelLoader] Initialized LLL Save File, Current Level Was: , Current Vanilla Save Is: LCSaveFile2
+[Info   :LethalLevelLoader] LethalLevelLoader Has Finished Initializing.
+[Info   : Unity Log] Weather chance: 0.04419278; 1
+[Info   :LethalLevelLoader] NetworkBundleManager Initializing.
+[Info   :LethalLevelLoader] Refeshing Loaded Bundles Status!
+[Info   :LethalLevelLoader] Sending LoadedStatus: True To Server!
+[Info   :LethalLevelLoader] LoadedStatus Is Currently: (1 / 1)
+[Info   :Rolling Giant] [RandomlyMoveWhileLooking]: moveSpeed: 6, moveAcceleration: 2, moveDeceleration: 0.5, rotateToLookAtPlayer: True, delayBeforeLookingAtPlayer: 2, lookAtPlayerDuration: 3, waitTimeMin: 1, waitTimeMax: 3, randomMoveTimeMin: 1, randomMoveTimeMax: 3, lookTimeBeforeAgro: 0
+[Error  : Unity Log] KeyNotFoundException: The given key '4257552972' was not present in the dictionary.
+Stack trace:
+System.Collections.Generic.Dictionary`2[TKey,TValue].get_Item (TKey key) (at <1071a2cb0cb3433aae80a793c277a048>:0)
+Unity.Netcode.RpcMessageHelpers.Handle (Unity.Netcode.NetworkContext& context, Unity.Netcode.RpcMetadata& metadata, Unity.Netcode.FastBufferReader& payload, Unity.Netcode.__RpcParams& rpcParams) (at <d961951ab868489cbec1aa9b2480688f>:0)
+Rethrow as Exception: Unhandled RPC exception!
+UnityEngine.Debug:LogException(Exception)
+Unity.Netcode.RpcMessageHelpers:Handle(NetworkContext&, RpcMetadata&, FastBufferReader&, __RpcParams&)
+Unity.Netcode.ClientRpcMessage:Handle(NetworkContext&)
+Unity.Netcode.NetworkBehaviour:__endSendClientRpc(FastBufferWriter&, UInt32, ClientRpcParams, RpcDelivery)
+RollingGiant.NetworkHandler:EmitSharedServerSettingsClientRpc()
+RollingGiant.NetworkHandler:SetNewAiType(RollingGiantAiType, Boolean)
+RollingGiant.NetworkHandler:SetAiType(RollingGiantAiType)
+RollingGiant.Patches.StartOfRoundPatches:RandomizeAiType()
+RollingGiant.Patches.StartOfRoundPatches:AddCustomRagdoll(StartOfRound)
+StartOfRound:DMD<StartOfRound::Awake>(StartOfRound)
+
+[Message:Rolling Giant] Rolling Giant AI changed: RandomlyMoveWhileLooking
+[Info   : Unity Log] Enabling connection callbacks in StartOfRound
+[Info   : Unity Log] Began listening to SceneManager_OnLoadComplete1 on this client
+[Info   : Unity Log] item awake: LightSwitchContainer; id: 11
+[Info   : Unity Log] placedPosition: (0.00, 0.00, 0.00)
+[Info   : Unity Log] item awake: Bunkbeds; id: 15
+[Info   : Unity Log] placedPosition: (0.00, 0.00, 0.00)
+[Info   : Unity Log] item awake: FileCabinet; id: 8
+[Info   : Unity Log] placedPosition: (0.00, 0.00, 0.00)
+[Info   : Unity Log] item awake: StorageCloset; id: 7
+[Info   : Unity Log] placedPosition: (0.00, 0.00, 0.00)
+[Info   : Unity Log] item awake: Terminal; id: 16
+[Info   : Unity Log] placedPosition: (0.00, 0.00, 0.00)
+[Warning: Unity Log] NetworkVariable is written to, but doesn't know its NetworkBehaviour yet. Are you modifying a NetworkVariable before the NetworkObject is spawned?
+[Warning: Unity Log] NetworkVariable is written to, but doesn't know its NetworkBehaviour yet. Are you modifying a NetworkVariable before the NetworkObject is spawned?
+[Warning: Unity Log] NetworkVariable is written to, but doesn't know its NetworkBehaviour yet. Are you modifying a NetworkVariable before the NetworkObject is spawned?
+[Info   :RugbugRedfern.SkinwalkerMod] HOST SENDING CONFIG TO CLIENTS
+[Info   :RugbugRedfern.SkinwalkerMod] SkinwalkerNetworkManager Awake
+[Info   : Unity Log] Initialized SkinwalkerNetworkManager
+[Warning: Unity Log] damageTrigger is disabled! Netcode for GameObjects does not support spawning disabled NetworkBehaviours! The InteractTrigger component was skipped during spawn!
+[Info   : Unity Log] 1107298560
+[Info   : Unity Log] 1107298560
+[Info   : Unity Log] level id: 0
+[Info   : Unity Log] Changing level
+[Info   :LethalLevelLoader] Refeshing Loaded Bundles Status!
+[Info   :LethalLevelLoader] Sending LoadedStatus: True To Server!
+[Info   :LethalLevelLoader] LoadedStatus Is Currently: (1 / 1)
+[Info   :LethalLevelLoader] Saving Current SelectableLevel: 41 Experimentation
+[Info   : Unity Log] Loading from data: for 41 Experimentation: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 220 Assurance: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 56 Vow: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 71 Gordion: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 61 March: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 20 Adamance: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 85 Rend: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 7 Dine: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 21 Offense: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 8 Titan: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 68 Artifice: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 44 Liquidation: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 5 Embrion: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 84 Ascension: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 13 Dejection: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 42 Kiri: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 01 Lua: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 65 Nostalgia: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 30 Row: iterations at 0, starting at node #-1
+[Info   : Unity Log] Loading from data: for 476 Taldor: iterations at 0, starting at node #-1
+[Info   : Unity Log] Weather chance: 0.04419278; 1
+[Info   : Unity Log] Item sales percentages #0: 0
+[Info   : Unity Log] Item sales percentages #1: 0
+[Info   : Unity Log] Item sales percentages #2: 0
+[Info   : Unity Log] Item sales percentages #3: 0
+[Info   : Unity Log] Item sales percentages #4: 0
+[Info   : Unity Log] Item sales percentages #5: 0
+[Info   : Unity Log] Item sales percentages #6: 0
+[Info   : Unity Log] Item sales percentages #7: 0
+[Info   : Unity Log] Item sales percentages #8: 0
+[Info   : Unity Log] Item sales percentages #9: 0
+[Info   : Unity Log] Item sales percentages #10: 0
+[Info   : Unity Log] Item sales percentages #11: 0
+[Info   : Unity Log] Item sales percentages #12: 0
+[Info   : Unity Log] Item sales percentages #13: 0
+[Info   : Unity Log] Item sales percentages #14: 0
+[Info   : Unity Log] Item sales percentages #15: 0
+[Info   : Unity Log] unlockable index: 0; Orange suit
+[Info   : Unity Log] item awake: ChangableSuit(Clone); id: -1
+[Warning: Unity Log] NetworkVariable is written to, but doesn't know its NetworkBehaviour yet. Are you modifying a NetworkVariable before the NetworkObject is spawned?
+[Info   : Unity Log] Suits: 1
+[Info   : Unity Log] Suit #0: 0
+[Info   : Unity Log] pos: (-2.45, 2.75, -8.41); rot: (0.00, 90.00, 0.00)
+[Info   : Unity Log] Key 'shipGrabbableItems' does not exist
+[Info   : Unity Log] Loaded vehicle ID: -1
+[Info   :JacobG5.JLL] [User] JLL Network Manager Initialized.
+[Info   :ReservedItemSlotCore-2.0.53] Initializing ReservedPlayerData for player: Player (1)
+[Info   :ReservedItemSlotCore-2.0.53] Initializing ReservedPlayerData for player: Player (3)
+[Info   :ReservedItemSlotCore-2.0.53] Initializing ReservedPlayerData for player: Player (2)
+[Info   :ReservedItemSlotCore-2.0.53] Initializing ReservedPlayerData for player: Player
+[Info   : Unity Log] Group credits: 60
+[Message:Rolling Giant] Added RollingGiant to debug list
+[Message:Rolling Giant] Added RollingGiant to debug list
+[Message:Rolling Giant] Added RollingGiant to debug list
+[Message:Rolling Giant] [HandleSpawnScrap] Adding scrap to Vow:12,March:12,Rend:12,Dine:12,Offense:12,Titan:12
+[Message:Rolling Giant] Added giant poster to 56 Vow with chance of 12
+[Message:Rolling Giant] Added giant poster to 61 March with chance of 12
+[Message:Rolling Giant] Added giant poster to 85 Rend with chance of 12
+[Message:Rolling Giant] Added giant poster to 7 Dine with chance of 12
+[Message:Rolling Giant] Added giant poster to 21 Offense with chance of 12
+[Message:Rolling Giant] Added giant poster to 8 Titan with chance of 12
+[Message:Rolling Giant] [HandleSpawnInSelection] Adding enemies to Vow:45,March:45,Rend:54,Dine:65,Offense:45,Titan:65
+[Message:Rolling Giant] Added RollingGiant to 56 Vow with chance of 45 (inside)
+[Message:Rolling Giant] Added RollingGiant to 61 March with chance of 45 (inside)
+[Message:Rolling Giant] Added RollingGiant to 85 Rend with chance of 54 (inside)
+[Message:Rolling Giant] Added RollingGiant to 7 Dine with chance of 65 (inside)
+[Message:Rolling Giant] Added RollingGiant to 21 Offense with chance of 45 (inside)
+[Message:Rolling Giant] Added RollingGiant to 8 Titan with chance of 65 (inside)
+[Info   : Unity Log] planet mold states length: $20
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/LightSwitchContainer/PlacementCollider"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/Cube"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/AnimatedShipDoor/HangarDoorLeft (1)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (1)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ControlDesk.001"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (3)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (7)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/StorageCloset/Cube.000/Cube"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (6)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (8)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (5)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/HangarShip/ShipBottomColliders/Cube (4)"
+[Info   : Unity Log] [HELMET_CAMERAS] Starting coroutine...
+[Info   : Unity Log] [HELMET_CAMERAS] 5 seconds for init mode... Please wait...
+[Info   : Unity Log] Called teleport function on Player
+[Info   : Unity Log] Taking control of player Player and enabling camera!
+[Info   : Unity Log] Called teleport function on Player (1)
+[Info   : Unity Log] Called teleport function on Player (2)
+[Info   : Unity Log] Called teleport function on Player (3)
+[Info   : Unity Log] Starting voice tracking for player: xXBimmyXx
+[Info   :ReservedItemSlotCore-2.0.53] Unlocking reserved item slot: flashlight
+[Info   : Unity Log] !!!! ENABLING CAMERA FOR PLAYER: Player
+[Info   : Unity Log] !!!! connectedPlayersAmount: 0
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Has beta?: {hasBeta}
+[Info   : Unity Log] Has beta save data: True
+[Info   :ReservedItemSlotCore-2.0.53] Unlocking reserved item slot: flashlight
+[Info   : Unity Log] [HELMET_CAMERAS] Ship camera founded...
+[Info   : Unity Log] [HELMET_CAMERAS] Monitors were changed...
+[Info   : Unity Log] [HELMET_CAMERAS] Turning off vanilla internal ship camera
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Update used by player client rpc has been called for interact trigger: TerminalScript
+[Info   : Unity Log] Set interminalmenu to true: True
+[Error  : Unity Log] Trying to add Caret (TMPro.TMP_SelectionCaret) for graphic rebuild while we are already inside a graphic rebuild loop. This is not supported.
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; True
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; True
+[Info   : Unity Log] isDemo:False ; True
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Parsed word: lua
+[Info   : Unity Log] noun keyword: lua ; verb keyword: route ; result null? : False
+[Info   : Unity Log] result: luaRoute
+[Info   :LethalLevelLoader] LockedNodeEventTest: ExtendedLevel Is: LuaExtendedLevel (LethalLevelLoader.ExtendedLevel), CurrentNode Is: MoonsCatalogue, LoadNode Is: luaRouteConfirm
+[Info   :LethalLevelLoader] LockedNodeEventTest: ExtendedLevel Is: LuaExtendedLevel (LethalLevelLoader.ExtendedLevel), CurrentNode Is: MoonsCatalogue, LoadNode Is: luaRouteConfirm
+[Info   : Unity Log] lockedPlayer null?: False
+[Info   : Unity Log] is lockedPlayer me? : True
+[Info   : Unity Log] lockedPlayer: Player
+[Info   : Unity Log] Stop special animation on TerminalScript, by Player (UnityEngine.Transform); Player (GameNetcodeStuff.PlayerControllerB)
+[Info   : Unity Log] Calling stop animation function StopUsing server rpc for player: 0
+[Info   : Unity Log] Stop special animation F
+[Info   : Unity Log] Stop special animation G
+[Info   : Unity Log] Quit terminal; inTerminalMenu true?: {playerScript.inTerminalMenu}
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Update used by player client rpc has been called for interact trigger: TerminalScript
+[Info   : Unity Log] Set interminalmenu to true: True
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; True
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; True
+[Info   : Unity Log] isDemo:False ; True
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Parsed word: taldor
+[Info   : Unity Log] noun keyword: taldor ; verb keyword: route ; result null? : False
+[Info   : Unity Log] result: taldorRoute
+[Info   :LethalLevelLoader] LockedNodeEventTest: ExtendedLevel Is: TaldorExtendedLevel (LethalLevelLoader.ExtendedLevel), CurrentNode Is: MoonsCatalogue, LoadNode Is: taldorRouteConfirm
+[Info   :LethalLevelLoader] LockedNodeEventTest: ExtendedLevel Is: TaldorExtendedLevel (LethalLevelLoader.ExtendedLevel), CurrentNode Is: MoonsCatalogue, LoadNode Is: taldorRouteConfirm
+[Info   : Unity Log] lockedPlayer null?: False
+[Info   : Unity Log] is lockedPlayer me? : True
+[Info   : Unity Log] lockedPlayer: Player
+[Info   : Unity Log] Stop special animation on TerminalScript, by Player (UnityEngine.Transform); Player (GameNetcodeStuff.PlayerControllerB)
+[Info   : Unity Log] Calling stop animation function StopUsing server rpc for player: 0
+[Info   : Unity Log] Stop special animation F
+[Info   : Unity Log] Stop special animation G
+[Info   : Unity Log] Quit terminal; inTerminalMenu true?: {playerScript.inTerminalMenu}
+[Info   : Unity Log] Update used by player client rpc has been called for interact trigger: TerminalScript
+[Info   : Unity Log] Set interminalmenu to true: True
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; True
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; True
+[Info   : Unity Log] isDemo:False ; True
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Parsed word: ascension
+[Info   : Unity Log] noun keyword: ascension ; verb keyword: route ; result null? : False
+[Info   : Unity Log] result: ascensionRoute
+[Info   :LethalLevelLoader] LockedNodeEventTest: ExtendedLevel Is: AscensionExtendedLevel (LethalLevelLoader.ExtendedLevel), CurrentNode Is: MoonsCatalogue, LoadNode Is: ascensionRouteConfirm
+[Info   :LethalLevelLoader] LockedNodeEventTest: ExtendedLevel Is: AscensionExtendedLevel (LethalLevelLoader.ExtendedLevel), CurrentNode Is: MoonsCatalogue, LoadNode Is: ascensionRouteConfirm
+[Info   : Unity Log] lockedPlayer null?: False
+[Info   : Unity Log] is lockedPlayer me? : True
+[Info   : Unity Log] lockedPlayer: Player
+[Info   : Unity Log] Stop special animation on TerminalScript, by Player (UnityEngine.Transform); Player (GameNetcodeStuff.PlayerControllerB)
+[Info   : Unity Log] Calling stop animation function StopUsing server rpc for player: 0
+[Info   : Unity Log] Stop special animation F
+[Info   : Unity Log] Stop special animation G
+[Info   : Unity Log] Quit terminal; inTerminalMenu true?: {playerScript.inTerminalMenu}
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Update used by player client rpc has been called for interact trigger: TerminalScript
+[Info   : Unity Log] Set interminalmenu to true: True
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; True
+[Info   : Unity Log] isDemo:False ; False
+[Info   : Unity Log] isDemo:False ; True
+[Info   : Unity Log] isDemo:False ; True
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Parsed word: march
+[Info   : Unity Log] noun keyword: march ; verb keyword: route ; result null? : False
+[Info   : Unity Log] result: 61route
+[Info   :LethalLevelLoader] LockedNodeEventTest: ExtendedLevel Is: MarchExtendedLevel (LethalLevelLoader.ExtendedLevel), CurrentNode Is: MoonsCatalogue, LoadNode Is: 61routeConfirm
+[Info   :LethalLevelLoader] LockedNodeEventTest: ExtendedLevel Is: MarchExtendedLevel (LethalLevelLoader.ExtendedLevel), CurrentNode Is: MoonsCatalogue, LoadNode Is: 61routeConfirm
+[Info   : Unity Log] Changing level server rpc 4
+[Info   : Unity Log] level id: 4
+[Info   : Unity Log] Changing level
+[Info   :LethalLevelLoader] Refeshing Loaded Bundles Status!
+[Info   :LethalLevelLoader] Sending LoadedStatus: True To Server!
+[Info   :LethalLevelLoader] LoadedStatus Is Currently: (1 / 1)
+[Info   :LethalLevelLoader] Saving Current SelectableLevel: 61 March
+[Info   : Unity Log] lockedPlayer null?: False
+[Info   : Unity Log] is lockedPlayer me? : True
+[Info   : Unity Log] lockedPlayer: Player
+[Info   : Unity Log] Stop special animation on TerminalScript, by Player (UnityEngine.Transform); Player (GameNetcodeStuff.PlayerControllerB)
+[Info   : Unity Log] Calling stop animation function StopUsing server rpc for player: 0
+[Info   : Unity Log] Stop special animation F
+[Info   : Unity Log] Stop special animation G
+[Info   : Unity Log] Quit terminal; inTerminalMenu true?: {playerScript.inTerminalMenu}
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Level id: 4
+[Info   : Unity Log] Current level null?: False
+[Info   : Unity Log] Current level planet name: 61 March
+[Info   : Unity Log] Update used by player client rpc has been called for interact trigger: StartGameLever
+[Info   : Unity Log] Lever animation: setting bool to True
+[Info   : Unity Log] Sent lever animation RPC on this client
+[Info   : Unity Log] lockedPlayer null?: False
+[Info   : Unity Log] is lockedPlayer me? : True
+[Info   : Unity Log] lockedPlayer: Player
+[Info   : Unity Log] Stop special animation on StartGameLever, by Player (UnityEngine.Transform); Player (GameNetcodeStuff.PlayerControllerB)
+[Info   : Unity Log] Stop special animation F
+[Info   : Unity Log] Loading scene
+[Info   : Unity Log] Scene that began loading: Level4March
+[Info   : Unity Log] LOADING GAME!!!!!
+[Info   : Unity Log] Waiting for all players to load!
+[Info   :Rolling Giant] [RandomlyMoveWhileLooking]: moveSpeed: 6, moveAcceleration: 2, moveDeceleration: 0.5, rotateToLookAtPlayer: True, delayBeforeLookingAtPlayer: 2, lookAtPlayerDuration: 3, waitTimeMin: 1, waitTimeMax: 3, randomMoveTimeMin: 1, randomMoveTimeMax: 3, lookTimeBeforeAgro: 0
+[Info   :Rolling Giant] Resetting all rolling giants!
+[Error  : Unity Log] KeyNotFoundException: The given key '4257552972' was not present in the dictionary.
+Stack trace:
+System.Collections.Generic.Dictionary`2[TKey,TValue].get_Item (TKey key) (at <1071a2cb0cb3433aae80a793c277a048>:0)
+Unity.Netcode.RpcMessageHelpers.Handle (Unity.Netcode.NetworkContext& context, Unity.Netcode.RpcMetadata& metadata, Unity.Netcode.FastBufferReader& payload, Unity.Netcode.__RpcParams& rpcParams) (at <d961951ab868489cbec1aa9b2480688f>:0)
+Rethrow as Exception: Unhandled RPC exception!
+UnityEngine.Debug:LogException(Exception)
+Unity.Netcode.RpcMessageHelpers:Handle(NetworkContext&, RpcMetadata&, FastBufferReader&, __RpcParams&)
+Unity.Netcode.ClientRpcMessage:Handle(NetworkContext&)
+Unity.Netcode.NetworkBehaviour:__endSendClientRpc(FastBufferWriter&, UInt32, ClientRpcParams, RpcDelivery)
+RollingGiant.NetworkHandler:EmitSharedServerSettingsClientRpc()
+RollingGiant.NetworkHandler:SetNewAiType(RollingGiantAiType, Boolean)
+RollingGiant.NetworkHandler:SetAiType(RollingGiantAiType)
+RollingGiant.Patches.StartOfRoundPatches:RandomizeAiType()
+StartOfRound:DMD<StartOfRound::StartGame>(StartOfRound)
+StartMatchLever:StartGame()
+StartMatchLever:PullLever()
+UnityEngine.Events.UnityEvent`1:Invoke(PlayerControllerB)
+InteractTrigger:StopSpecialAnimation()
+<specialInteractAnimation>d__68:MoveNext()
+UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+
+[Message:Rolling Giant] Rolling Giant AI changed: RandomlyMoveWhileLooking
+[Info   : Unity Log] Stop special animation G
+[Warning: Unity Log] One Static Lighting Sky component was already set for baking, only the latest one will be used.
+[Warning: Unity Log] LadderTrigger is disabled! Netcode for GameObjects does not support spawning disabled NetworkBehaviours! The InteractTrigger component was skipped during spawn!
+[Warning: Unity Log] LadderTrigger is disabled! Netcode for GameObjects does not support spawning disabled NetworkBehaviours! The InteractTrigger component was skipped during spawn!
+[Warning: Unity Log] LadderTrigger is disabled! Netcode for GameObjects does not support spawning disabled NetworkBehaviours! The InteractTrigger component was skipped during spawn!
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Environment/SteelDoorFake/DoorMesh/Cube"
+[Info   :LethalLevelLoader] Getting Random DungeonFlows!
+[Info   :LethalLevelLoader] ExtendedLevel <-> ExtendedDungeonFlow Dynamic Matching Report.
+
+Info For ExtendedLevel: MarchExtendedLevel | Planet Name: March | Content Tags: Free, Valley, Vanilla | Route Price: 0 | Current Weather: None
+Unviable ExtendedDungeonFlows: Facility, Haunted Mansion, Facility, Mineshaft
+Viable ExtendedDungeonFlows: Facility (300)
+
+[Info   :LethalLevelLoader] Setting Random DungeonFlows!
+[Info   :LethalLevelLoader] Fire Exit Patch Report, Details Below;
+
+EntranceTeleport's Found, March Contains 4 Entrances! ( 3 Fire Escapes) 
+Main Entrance: EntranceTeleportA (Entrance ID: 0)
+Alternate Entrance: EntranceTeleportB (Entrance ID: 1)
+Alternate Entrance: EntranceTeleportC (Entrance ID: 2)
+Alternate Entrance: EntranceTeleportD (Entrance ID: 3)
+Found Fire Escape GlobalProp: (ID: 1231), Modifying Spawn rate Count From (3,3) To (3,3)
+
+
+[Info   :LethalLevelLoader] Created New Day History Log! PlanetName: March ,Facility ,Quota: 0 , Day: 1 , Weather: None
+[Info   : Unity Log] Dungeon finished generating in one frame.
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (1)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (2)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (3)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (1)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (1)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (1)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (2)
+[Info   : Unity Log] lockedPlayer null?: True
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/LargeForkTileB(Clone)/Colliders/RailColliders/Cube (159)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/LargeForkTileB(Clone)/Colliders/RailColliders/Cube (26)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/LargeForkTileB(Clone)/Colliders/RailColliders/Cube (27)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/LargeForkTileB(Clone)/Colliders/RailColliders/Cube (99)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/LargeForkTileB(Clone)/Colliders/RailColliders/Cube (158)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/LargeForkTileB(Clone)/Colliders/RailColliders/Cube (160)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe6/Collider (5)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe6/Collider (4)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe7/Collider (7)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe7/Collider (9)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe6/Collider (6)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe7/Collider (8)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (1)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (2)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (9)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (8)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (4)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (6)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (7)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (10)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (3)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (5)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Pipes/Pipe6 (1)/Cube (34)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Pipes/Pipe6 (1)/Cube (36)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Pipes/Pipe6 (1)/Cube (35)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe6/Collider (5)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe6/Collider (4)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe7/Collider (7)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe7/Collider (9)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe6/Collider (6)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe7/Collider (8)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe7/Collider (7)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe7/Collider (9)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/HallwayCorner(Clone)/Pipes/SWCorner/Pipe7/Collider (8)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (1)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (2)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (9)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (8)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (4)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (6)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (7)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (10)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (3)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1(Clone)/CatwalkStairs.002/StairCollider (5)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (25)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (18)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (16)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (15)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (17)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (13)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (24)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (14)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (20)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (11)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (19)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (12)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (21)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (23)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (22)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/CatwalkTile2x1Split(Clone)/Colliders/StairCollider (26)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Props/LungDockingStation2/LungSocketMachine/BigSocket/Collisions/Cube"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Props/LungDockingStation2/LungSocketMachine/BigSocket/Collisions/Cube (1)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Props/LungDockingStation2/LungSocketMachine/BigSocket/Collisions/Cube (3)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Props/LungDockingStation2/LungSocketMachine/BigSocket/Collisions/Cube (4)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Props/LungDockingStation2/LungSocketMachine/BigSocket/Collisions/Cube (5)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Props/LungDockingStation2/LungSocketMachine/BigSocket/Collisions/Cube (2)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Props/LungDockingStation2/LungSocketMachine/BigSocket/Collisions/Cube (6)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Systems/LevelGeneration/LevelGenerationRoot/DoubleDoorRoom(Clone)/Props/LungDockingStation2/LungSocketMachine/BigSocket/Collisions/Cube (7)"
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Players finished generating the new floor
+[Info   : Unity Log] Spawning synced props on server. Length: 52
+[Warning: Unity Log] Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (SteamValve(Clone)).
+[Warning: Unity Log] Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (SteamValve(Clone)).
+[Warning: Unity Log] Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (SteamValve(Clone)).
+[Info   : Unity Log] Number of scrap to spawn: 15. minTotalScrapValue: 300. Total value of items: 0.
+[Info   : Unity Log] Item spawning: Gift ; item parent : null 
+[Info   : Unity Log] Start falling position: (4.91, -220.11, 226.96)
+[Info   : Unity Log] Item spawning: Remote ; item parent : null 
+[Info   : Unity Log] Start falling position: (19.93, -232.11, 285.03)
+[Info   : Unity Log] Item spawning: V-type engine ; item parent : null 
+[Info   : Unity Log] Start falling position: (-26.56, -219.17, 71.79)
+[Info   : Unity Log] Item spawning: Bottles ; item parent : null 
+[Info   : Unity Log] Start falling position: (7.17, -215.30, 99.77)
+[Info   : Unity Log] Item spawning: Metal sheet ; item parent : null 
+[Info   : Unity Log] Start falling position: (13.87, -232.01, 292.76)
+[Info   : Unity Log] Item spawning: Flask ; item parent : null 
+[Info   : Unity Log] Start falling position: (15.45, -219.36, 194.99)
+[Info   : Unity Log] Item spawning: Bottles ; item parent : null 
+[Info   : Unity Log] Start falling position: (24.25, -227.85, 248.01)
+[Info   : Unity Log] Item spawning: Easter egg ; item parent : null 
+[Info   : Unity Log] Start falling position: (43.15, -220.79, 341.94)
+[Info   : Unity Log] Item spawning: Stop sign ; item parent : null 
+[Info   : Unity Log] Start falling position: (-23.37, -216.93, 71.51)
+[Info   : Unity Log] Item spawning: Tea kettle ; item parent : null 
+[Info   : Unity Log] Start falling position: (-45.29, -219.57, 71.98)
+[Info   : Unity Log] Item spawning: V-type engine ; item parent : null 
+[Info   : Unity Log] Start falling position: (62.07, -225.41, 303.89)
+[Info   : Unity Log] Item spawning: Metal sheet ; item parent : null 
+[Info   : Unity Log] Start falling position: (-29.64, -225.77, 236.84)
+[Info   : Unity Log] Item spawning: Cookie mold pan ; item parent : null 
+[Info   : Unity Log] Start falling position: (-6.14, -213.41, 186.67)
+[Info   : Unity Log] Item spawning: Flask ; item parent : null 
+[Info   : Unity Log] Start falling position: (-42.06, -218.56, 66.25)
+[Info   : Unity Log] Item spawning: Stop sign ; item parent : null 
+[Info   : Unity Log] Start falling position: (-2.19, -219.50, 202.04)
+[Info   : Unity Log] BigDoor(Clone) creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] BigDoor(Clone) creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] BigDoor(Clone) creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] BigDoor(Clone) creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] BigDoor(Clone) creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] BigDoor(Clone) creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] BigDoor(Clone) creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] BigDoor(Clone) creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] BigDoor(Clone) creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] BigDoor(Clone) creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] Landmine creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] Landmine creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] Landmine creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] Landmine creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] Landmine creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Info   : Unity Log] TurretScript creating doorcode object in parent MapScreenUIWorldSpace (UnityEngine.RectTransform): DoorCodeUIObject(Clone)
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "EnginePart(Clone)/ScanNode"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "EnginePart(Clone)"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "EnginePart(Clone)/ScanNode"
+[Warning: Unity Log] BoxCollider does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "EnginePart(Clone)"
+[Info   : Unity Log] Setting door BigDoor(Clone) with code o5 to open
+[Info   : Unity Log] setting big door open for door BigDoor(Clone); True; True
+[Info   : Unity Log] Setting door BigDoor(Clone) with code r4 to open
+[Info   : Unity Log] setting big door open for door BigDoor(Clone); True; True
+[Info   : Unity Log] Setting door BigDoor(Clone) with code m9 to open
+[Info   : Unity Log] setting big door open for door BigDoor(Clone); True; True
+[Info   : Unity Log] Turning lights on at start
+[Info   : Unity Log] D
+[Info   : Unity Log] hour: 2; timeUpToCurrentHour: 120; baseChance: -2.591902, enemiesToSpawn: 0
+[Info   : Unity Log] D
+[Info   : Unity Log] hour: 4; timeUpToCurrentHour: 240; baseChance: -2.047008, enemiesToSpawn: 0
+[Info   : Unity Log] D
+[Info   : Unity Log] hour: 6; timeUpToCurrentHour: 360; baseChance: -1.371132, enemiesToSpawn: 0
+[Info   : Unity Log] D
+[Info   : Unity Log] hour: 8; timeUpToCurrentHour: 480; baseChance: -0.5507153, enemiesToSpawn: 0
+[Info   : Unity Log] D
+[Info   : Unity Log] hour: 10; timeUpToCurrentHour: 600; baseChance: 0.4944541, enemiesToSpawn: 0
+[Info   : Unity Log] D
+[Info   : Unity Log] hour: 12; timeUpToCurrentHour: 720; baseChance: 1.764084, enemiesToSpawn: 3
+[Info   : Unity Log] E0
+[Info   : Unity Log] F0
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F1
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F2
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F3
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] Enemy 'Baboon hawk' rarity: 85; time multiplier: 1
+[Info   : Unity Log] Enemy probability without number falloff: 85
+[Info   : Unity Log] Enemy number falloff probability: 85; number falloff multiplier y: 1; x : 0
+[Info   : Unity Log] J
+[Info   : Unity Log] K
+[Info   : Unity Log] L
+[Info   : Unity Log] M
+[Info   : Unity Log] Got enemy that will spawn for hour #12: MouthDog
+[Info   : Unity Log] E1
+[Info   : Unity Log] F0
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F1
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F2
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F3
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] Enemy 'Baboon hawk' rarity: 85; time multiplier: 1
+[Info   : Unity Log] Enemy probability without number falloff: 85
+[Info   : Unity Log] Enemy number falloff probability: 85; number falloff multiplier y: 1; x : 0
+[Info   : Unity Log] J
+[Info   : Unity Log] K
+[Info   : Unity Log] L
+[Info   : Unity Log] M
+[Info   : Unity Log] Got enemy that will spawn for hour #12: Baboon hawk
+[Info   : Unity Log] N
+[Info   : Unity Log] P
+[Info   : Unity Log] R
+[Info   : Unity Log] E2
+[Info   : Unity Log] F0
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F1
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F2
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F3
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] Enemy 'Baboon hawk' rarity: 85; time multiplier: 1
+[Info   : Unity Log] Enemy probability without number falloff: 85
+[Info   : Unity Log] Enemy number falloff probability: 156; number falloff multiplier y: 1.836358; x : 0.1
+[Info   : Unity Log] J
+[Info   : Unity Log] K
+[Info   : Unity Log] L
+[Info   : Unity Log] M
+[Info   : Unity Log] Got enemy that will spawn for hour #12: Baboon hawk
+[Info   : Unity Log] N
+[Info   : Unity Log] P
+[Info   : Unity Log] R
+[Info   : Unity Log] D
+[Info   : Unity Log] hour: 14; timeUpToCurrentHour: 840; baseChance: 3.122558, enemiesToSpawn: 0
+[Info   : Unity Log] D
+[Info   : Unity Log] hour: 16; timeUpToCurrentHour: 960; baseChance: 3.996818, enemiesToSpawn: 0
+[Info   : Unity Log] D
+[Info   : Unity Log] hour: 18; timeUpToCurrentHour: 1080; baseChance: 5.144018, enemiesToSpawn: 6
+[Info   : Unity Log] E0
+[Info   : Unity Log] F0
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F1
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F2
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F3
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] Enemy 'Baboon hawk' rarity: 85; time multiplier: 1
+[Info   : Unity Log] Enemy probability without number falloff: 85
+[Info   : Unity Log] Enemy number falloff probability: 200; number falloff multiplier y: 2.360605; x : 0.2
+[Info   : Unity Log] J
+[Info   : Unity Log] K
+[Info   : Unity Log] L
+[Info   : Unity Log] M
+[Info   : Unity Log] Got enemy that will spawn for hour #18: Baboon hawk
+[Info   : Unity Log] N
+[Info   : Unity Log] P
+[Info   : Unity Log] R
+[Info   : Unity Log] S
+[Info   : Unity Log] E1
+[Info   : Unity Log] F0
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F1
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F2
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F3
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] Enemy 'Baboon hawk' rarity: 85; time multiplier: 1
+[Info   : Unity Log] Enemy probability without number falloff: 85
+[Info   : Unity Log] Enemy number falloff probability: 141; number falloff multiplier y: 1.665686; x : 0.3
+[Info   : Unity Log] J
+[Info   : Unity Log] K
+[Info   : Unity Log] L
+[Info   : Unity Log] M
+[Info   : Unity Log] Got enemy that will spawn for hour #18: Baboon hawk
+[Info   : Unity Log] N
+[Info   : Unity Log] P
+[Info   : Unity Log] Q
+[Info   : Unity Log] Nests spawned was > 1; continuing without spawning nest
+[Info   : Unity Log] E2
+[Info   : Unity Log] F0
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F1
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F2
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F3
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] Enemy 'Baboon hawk' rarity: 85; time multiplier: 1
+[Info   : Unity Log] Enemy probability without number falloff: 85
+[Info   : Unity Log] Enemy number falloff probability: 95; number falloff multiplier y: 1.121096; x : 0.4
+[Info   : Unity Log] J
+[Info   : Unity Log] K
+[Info   : Unity Log] L
+[Info   : Unity Log] M
+[Info   : Unity Log] Got enemy that will spawn for hour #18: Baboon hawk
+[Info   : Unity Log] N
+[Info   : Unity Log] P
+[Info   : Unity Log] Q
+[Info   : Unity Log] Nests spawned was > 1; continuing without spawning nest
+[Info   : Unity Log] E3
+[Info   : Unity Log] F0
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F1
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F2
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F3
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] Enemy 'Baboon hawk' rarity: 85; time multiplier: 1
+[Info   : Unity Log] Enemy probability without number falloff: 85
+[Info   : Unity Log] Enemy number falloff probability: 67; number falloff multiplier y: 0.7958443; x : 0.5
+[Info   : Unity Log] J
+[Info   : Unity Log] K
+[Info   : Unity Log] L
+[Info   : Unity Log] M
+[Info   : Unity Log] Got enemy that will spawn for hour #18: ForestGiant
+[Info   : Unity Log] E4
+[Info   : Unity Log] F0
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F1
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F2
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F3
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] Enemy 'Baboon hawk' rarity: 85; time multiplier: 1
+[Info   : Unity Log] Enemy probability without number falloff: 85
+[Info   : Unity Log] Enemy number falloff probability: 67; number falloff multiplier y: 0.7958443; x : 0.5
+[Info   : Unity Log] J
+[Info   : Unity Log] K
+[Info   : Unity Log] L
+[Info   : Unity Log] M
+[Info   : Unity Log] Got enemy that will spawn for hour #18: Baboon hawk
+[Info   : Unity Log] N
+[Info   : Unity Log] P
+[Info   : Unity Log] Q
+[Info   : Unity Log] Nests spawned was > 1; continuing without spawning nest
+[Info   : Unity Log] E5
+[Info   : Unity Log] F0
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F1
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F2
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] J
+[Info   : Unity Log] F3
+[Info   : Unity Log] G
+[Info   : Unity Log] H
+[Info   : Unity Log] Enemy 'Baboon hawk' rarity: 85; time multiplier: 1
+[Info   : Unity Log] Enemy probability without number falloff: 85
+[Info   : Unity Log] Enemy number falloff probability: 46; number falloff multiplier y: 0.548436; x : 0.6
+[Info   : Unity Log] J
+[Info   : Unity Log] K
+[Info   : Unity Log] L
+[Info   : Unity Log] M
+[Info   : Unity Log] Got enemy that will spawn for hour #18: ForestGiant
+[Info   : Unity Log] T
+[Info   : Unity Log] global startposition falltoground for object GiftBox(Clone): (4.91, -220.11, 226.96)
+[Info   : Unity Log] Item Gift landed on : StairCollider / StairCollider
+[Info   : Unity Log] global startposition falltoground for object Remote(Clone): (19.93, -232.11, 285.03)
+[Info   : Unity Log] Item Remote landed on : Wall (1) / Wall (1)
+[Info   : Unity Log] global startposition falltoground for object EnginePart(Clone): (-26.56, -219.17, 71.79)
+[Info   : Unity Log] Item V-type engine landed on : Cube (4) / Cube (4)
+[Info   : Unity Log] global startposition falltoground for object BinFullOfBottles(Clone): (7.17, -215.30, 99.77)
+[Info   : Unity Log] Item Bottles landed on : ComplexFactoryRoom / ComplexFactoryRoom
+[Info   : Unity Log] global startposition falltoground for object MetalSheet(Clone): (13.87, -232.01, 292.76)
+[Info   : Unity Log] Item Metal sheet landed on : StairCollider / StairCollider
+[Info   : Unity Log] global startposition falltoground for object Flask(Clone): (15.45, -219.36, 194.99)
+[Info   : Unity Log] Item Flask landed on : Mesh / Mesh
+[Info   : Unity Log] global startposition falltoground for object BinFullOfBottles(Clone): (24.25, -227.85, 248.01)
+[Info   : Unity Log] Item Bottles landed on : StairCollider / StairCollider
+[Info   : Unity Log] global startposition falltoground for object EasterEgg(Clone): (43.15, -220.79, 341.94)
+[Info   : Unity Log] Item Easter egg landed on : StairCollider / StairCollider
+[Info   : Unity Log] global startposition falltoground for object StopSign(Clone): (-23.37, -216.93, 71.51)
+[Info   : Unity Log] Item Stop sign landed on : Collider / Collider
+[Info   : Unity Log] global startposition falltoground for object TeaKettle(Clone): (-45.29, -219.57, 71.98)
+[Info   : Unity Log] Item Tea kettle landed on : Cube (4) / Cube (4)
+[Info   : Unity Log] global startposition falltoground for object EnginePart(Clone): (62.07, -225.41, 303.89)
+[Info   : Unity Log] Item V-type engine landed on : OutsideFloorMat / OutsideFloorMat
+[Info   : Unity Log] global startposition falltoground for object MetalSheet(Clone): (-29.64, -225.77, 236.84)
+[Info   : Unity Log] Item Metal sheet landed on : StairCollider / StairCollider
+[Info   : Unity Log] global startposition falltoground for object CookieMoldPan(Clone): (-6.14, -213.41, 186.67)
+[Info   : Unity Log] Item Cookie mold pan landed on : CatwalkCollider / CatwalkCollider
+[Info   : Unity Log] global startposition falltoground for object Flask(Clone): (-42.06, -218.56, 66.25)
+[Info   : Unity Log] Item Flask landed on : Collider / Collider
+[Info   : Unity Log] global startposition falltoground for object StopSign(Clone): (-2.19, -219.50, 202.04)
+[Info   : Unity Log] Item Stop sign landed on : Wall / Wall
+[Info   : Unity Log] Item spawning: Key ; item parent : null 
+[Info   : Unity Log] Start falling position: (-17.69, -219.57, 181.67)
+[Info   : Unity Log] Item spawning: Key ; item parent : null 
+[Info   : Unity Log] Start falling position: (10.40, -219.57, 116.59)
+[Info   : Unity Log] Item spawning: Key ; item parent : null 
+[Info   : Unity Log] Start falling position: (16.49, -225.81, 192.35)
+[Info   : Unity Log] Item spawning: Key ; item parent : null 
+[Info   : Unity Log] Start falling position: (-2.59, -219.52, 85.11)
+[Info   : Unity Log] global startposition falltoground for object Key(Clone): (-17.69, -219.57, 181.67)
+[Info   : Unity Log] Item Key landed on : mesh / mesh
+[Info   : Unity Log] global startposition falltoground for object Key(Clone): (10.40, -219.57, 116.59)
+[Info   : Unity Log] Item Key landed on : mesh / mesh
+[Info   : Unity Log] global startposition falltoground for object Key(Clone): (16.49, -225.81, 192.35)
+[Info   : Unity Log] Item Key landed on : StairCollider / StairCollider
+[Info   : Unity Log] global startposition falltoground for object Key(Clone): (-2.59, -219.52, 85.11)
+[Info   : Unity Log] Item Key landed on : Mesh / Mesh
+[Info   : Unity Log] startofround: 4; 0
+[Info   :Starlancer AI Fix] Finding outside AI nodes.
+[Info   :Starlancer AI Fix] Finding inside AI nodes.
+[Info   : Unity Log] Set targetfloorposition of hive: (-11.97, 1.89, -48.03)
+[Warning: Unity Log] Making this hive ungrabbable by enemies
+[Info   : Unity Log] Set targetfloorposition of hive: (112.89, -6.71, 30.47)
+[Warning: Unity Log] Making this hive ungrabbable by enemies
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Update used by player client rpc has been called for interact trigger: TerminalScript
+[Info   : Unity Log] Set interminalmenu to true: True
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Parsed word: pro
+[Info   : Unity Log] Parsed word: flash
+[Info   : Unity Log] noun keyword: pro flashlight ; verb keyword: buy ; result null? : False
+[Info   : Unity Log] result: buyProFlashlight1
+[Info   : Unity Log] clientRPC scrap values length: 15
+[Info   : Unity Log] lockedPlayer null?: False
+[Info   : Unity Log] is lockedPlayer me? : True
+[Info   : Unity Log] lockedPlayer: Player
+[Info   : Unity Log] Stop special animation on TerminalScript, by Player (UnityEngine.Transform); Player (GameNetcodeStuff.PlayerControllerB)
+[Info   : Unity Log] Calling stop animation function StopUsing server rpc for player: 0
+[Info   : Unity Log] Stop special animation F
+[Info   : Unity Log] Stop special animation G
+[Info   : Unity Log] Quit terminal; inTerminalMenu true?: {playerScript.inTerminalMenu}
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Play time of day sfx
+[Info   : Unity Log] Play music!; ; 0.7
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Item spawning: Pro-flashlight ; item parent : Props (UnityEngine.Transform)
+[Info   : Unity Log] Start falling position: (32.58, 1.60, -39.32)
+[Info   : Unity Log] global startposition falltoground for object FlashlightItem(Clone): (15.14, 9.21, -55.79)
+[Info   : Unity Log] Item Pro-flashlight landed on : CompletedMarchTerrain / CompletedMarchTerrain
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :ReservedItemSlotCore-2.0.53] Beginning grab on reserved item: Pro-flashlight Previous item slot: 0
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Focusing reserved hotbar slots. NewIndex: 4 OldIndex: 0 ReservedStartIndex: 4
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Unfocusing reserved hotbar slots. NewIndex: 0 OldIndex: 4 ReservedStartIndex: 4
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Focusing reserved hotbar slots. NewIndex: 4 OldIndex: 0 ReservedStartIndex: 4
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Unfocusing reserved hotbar slots. NewIndex: 0 OldIndex: 4 ReservedStartIndex: 4
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Focusing reserved hotbar slots. NewIndex: 4 OldIndex: 0 ReservedStartIndex: 4
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Unfocusing reserved hotbar slots. NewIndex: 0 OldIndex: 4 ReservedStartIndex: 4
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Focusing reserved hotbar slots. NewIndex: 4 OldIndex: 0 ReservedStartIndex: 4
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Unfocusing reserved hotbar slots. NewIndex: 0 OldIndex: 4 ReservedStartIndex: 4
+[Info   : Unity Log] Called teleport function on Player
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Focusing reserved hotbar slots. NewIndex: 4 OldIndex: 0 ReservedStartIndex: 4
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Unfocusing reserved hotbar slots. NewIndex: 0 OldIndex: 4 ReservedStartIndex: 4
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Called teleport function on Player
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Called teleport function on Player
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Focusing reserved hotbar slots. NewIndex: 4 OldIndex: 0 ReservedStartIndex: 4
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Unfocusing reserved hotbar slots. NewIndex: 0 OldIndex: 4 ReservedStartIndex: 4
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Triggering animated object trigger bool: setting to True
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] enemy rush index is -1; current index 0
+[Info   : Unity Log] Probability: 38; enemy type: Centipede
+[Info   : Unity Log] enemy rush index is -1; current index 1
+[Info   : Unity Log] Probability: 64; enemy type: Bunker Spider
+[Info   : Unity Log] enemy rush index is -1; current index 2
+[Info   : Unity Log] Probability: 36; enemy type: Hoarding bug
+[Info   : Unity Log] enemy rush index is -1; current index 3
+[Info   : Unity Log] Probability: 44; enemy type: Flowerman
+[Info   : Unity Log] enemy rush index is -1; current index 4
+[Info   : Unity Log] Probability: 73; enemy type: Crawler
+[Info   : Unity Log] enemy rush index is -1; current index 5
+[Info   : Unity Log] Probability: 14; enemy type: Blob
+[Info   : Unity Log] enemy rush index is -1; current index 6
+[Info   : Unity Log] Probability: 10; enemy type: Spring
+[Info   : Unity Log] enemy rush index is -1; current index 7
+[Info   : Unity Log] Probability: 9; enemy type: Puffer
+[Info   : Unity Log] enemy rush index is -1; current index 8
+[Info   : Unity Log] Probability: 0; enemy type: Jester
+[Info   : Unity Log] enemy rush index is -1; current index 9
+[Info   : Unity Log] Probability: 3; enemy type: Nutcracker
+[Info   : Unity Log] enemy rush index is -1; current index 10
+[Info   : Unity Log] Probability: 9; enemy type: Maneater
+[Info   : Unity Log] enemy rush index is -1; current index 11
+[Info   : Unity Log] Probability: 62; enemy type: RollingGiant
+[Info   : Unity Log] ADDING ENEMY #5: Blob
+[Info   : Unity Log] Adding 1 to power level, enemy: Blob
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Look rotation viewing vector is zero
+[Info   : Unity Log] Look rotation viewing vector is zero
+[Info   : Unity Log] Look rotation viewing vector is zero
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DoublewingedBird(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Look rotation viewing vector is zero
+[Info   : Unity Log] Look rotation viewing vector is zero
+[Info   : Unity Log] Look rotation viewing vector is zero
+[Info   : Unity Log] Look rotation viewing vector is zero
+[Info   : Unity Log] Look rotation viewing vector is zero
+[Info   : Unity Log] Look rotation viewing vector is zero
+[Info   : Unity Log] Kill enemy called! destroy: True
+[Info   : Unity Log] Kill enemy called on server, destroy true
+[Info   : Unity Log] Destroy enemy called
+[Info   : Unity Log] Despawn network object in kill enemy called!
+[Info   : Unity Log] Kill enemy called! destroy: True
+[Info   : Unity Log] Kill enemy called on server, destroy true
+[Info   : Unity Log] Destroy enemy called
+[Info   : Unity Log] Despawn network object in kill enemy called!
+[Info   : Unity Log] Kill enemy called! destroy: True
+[Info   : Unity Log] Kill enemy called on server, destroy true
+[Info   : Unity Log] Destroy enemy called
+[Info   : Unity Log] Despawn network object in kill enemy called!
+[Info   :Starlancer AI Fix] DoublewingedBird(Clone) from the daytime enemy list has died; 
+Previous daytime power level is 6
+[Info   :Starlancer AI Fix] Removing DoublewingedBird(Clone)'s power (1) from the RoundManager; 
+Current daytime power level is 5
+[Info   :Starlancer AI Fix] DoublewingedBird(Clone) from the daytime enemy list has died; 
+Previous daytime power level is 5
+[Info   :Starlancer AI Fix] Removing DoublewingedBird(Clone)'s power (1) from the RoundManager; 
+Current daytime power level is 4
+[Info   :Starlancer AI Fix] DoublewingedBird(Clone) from the daytime enemy list has died; 
+Previous daytime power level is 4
+[Info   :Starlancer AI Fix] Removing DoublewingedBird(Clone)'s power (1) from the RoundManager; 
+Current daytime power level is 3
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Picked up scrap Bottles was not in the normal places; reparenting it now
+[Info   : Unity Log] Picked up scrap Bottles is not in the elevator; parenting it to spawnedScrapContainer
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] Called teleport function on Player
+[Info   : Unity Log] Play time of day sfx
+[Info   : Unity Log] Play music!; ; 0.7
+[Info   : Unity Log] Called teleport function on Player
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Found enemy vent which has its time up: VentEntrance(Clone). Spawning Blob from vent.
+[Info   : Unity Log] Spawned enemy from vent
+[Info   :Starlancer AI Fix] The Enemy Whitelist contains: Blob, Butler, Centipede, Crawler, Flowerman, HoarderBug, Nutcracker, SandSpider.
+[Info   :Starlancer AI Fix] Adding IVisibleThreat component to Blob(Clone).
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Triggering animated object trigger bool: setting to True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Focusing reserved hotbar slots. NewIndex: 4 OldIndex: 0 ReservedStartIndex: 4
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Unfocusing reserved hotbar slots. NewIndex: 0 OldIndex: 4 ReservedStartIndex: 4
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Focusing reserved hotbar slots. NewIndex: 4 OldIndex: 0 ReservedStartIndex: 4
+[Info   : Unity Log] enemy rush index is -1; current index 0
+[Info   : Unity Log] Probability: 38; enemy type: Centipede
+[Info   : Unity Log] enemy rush index is -1; current index 1
+[Info   : Unity Log] Probability: 64; enemy type: Bunker Spider
+[Info   : Unity Log] enemy rush index is -1; current index 2
+[Info   : Unity Log] Probability: 36; enemy type: Hoarding bug
+[Info   : Unity Log] enemy rush index is -1; current index 3
+[Info   : Unity Log] Probability: 52; enemy type: Flowerman
+[Info   : Unity Log] enemy rush index is -1; current index 4
+[Info   : Unity Log] Probability: 73; enemy type: Crawler
+[Info   : Unity Log] enemy rush index is -1; current index 5
+[Info   : Unity Log] Probability: 14; enemy type: Blob
+[Info   : Unity Log] enemy rush index is -1; current index 6
+[Info   : Unity Log] Probability: 10; enemy type: Spring
+[Info   : Unity Log] enemy rush index is -1; current index 7
+[Info   : Unity Log] Probability: 9; enemy type: Puffer
+[Info   : Unity Log] enemy rush index is -1; current index 8
+[Info   : Unity Log] Probability: 0; enemy type: Jester
+[Info   : Unity Log] enemy rush index is -1; current index 9
+[Info   : Unity Log] Probability: 3; enemy type: Nutcracker
+[Info   : Unity Log] enemy rush index is -1; current index 10
+[Info   : Unity Log] Probability: 9; enemy type: Maneater
+[Info   : Unity Log] enemy rush index is -1; current index 11
+[Info   : Unity Log] Probability: 50; enemy type: RollingGiant
+[Info   : Unity Log] ADDING ENEMY #2: Hoarding bug
+[Info   : Unity Log] Adding 1 to power level, enemy: Hoarding bug
+[Info   : Unity Log] enemy rush index is -1; current index 0
+[Info   : Unity Log] Probability: 38; enemy type: Centipede
+[Info   : Unity Log] enemy rush index is -1; current index 1
+[Info   : Unity Log] Probability: 64; enemy type: Bunker Spider
+[Info   : Unity Log] enemy rush index is -1; current index 2
+[Info   : Unity Log] Probability: 36; enemy type: Hoarding bug
+[Info   : Unity Log] enemy rush index is -1; current index 3
+[Info   : Unity Log] Probability: 52; enemy type: Flowerman
+[Info   : Unity Log] enemy rush index is -1; current index 4
+[Info   : Unity Log] Probability: 73; enemy type: Crawler
+[Info   : Unity Log] enemy rush index is -1; current index 5
+[Info   : Unity Log] Probability: 14; enemy type: Blob
+[Info   : Unity Log] enemy rush index is -1; current index 6
+[Info   : Unity Log] Probability: 10; enemy type: Spring
+[Info   : Unity Log] enemy rush index is -1; current index 7
+[Info   : Unity Log] Probability: 9; enemy type: Puffer
+[Info   : Unity Log] enemy rush index is -1; current index 8
+[Info   : Unity Log] Probability: 0; enemy type: Jester
+[Info   : Unity Log] enemy rush index is -1; current index 9
+[Info   : Unity Log] Probability: 3; enemy type: Nutcracker
+[Info   : Unity Log] enemy rush index is -1; current index 10
+[Info   : Unity Log] Probability: 9; enemy type: Maneater
+[Info   : Unity Log] enemy rush index is -1; current index 11
+[Info   : Unity Log] Probability: 50; enemy type: RollingGiant
+[Info   : Unity Log] ADDING ENEMY #1: Bunker Spider
+[Info   : Unity Log] Adding 2 to power level, enemy: Bunker Spider
+[Info   : Unity Log] enemy rush index is -1; current index 0
+[Info   : Unity Log] Probability: 38; enemy type: Centipede
+[Info   : Unity Log] enemy rush index is -1; current index 2
+[Info   : Unity Log] Probability: 36; enemy type: Hoarding bug
+[Info   : Unity Log] enemy rush index is -1; current index 3
+[Info   : Unity Log] Probability: 52; enemy type: Flowerman
+[Info   : Unity Log] enemy rush index is -1; current index 4
+[Info   : Unity Log] Probability: 73; enemy type: Crawler
+[Info   : Unity Log] enemy rush index is -1; current index 5
+[Info   : Unity Log] Probability: 14; enemy type: Blob
+[Info   : Unity Log] enemy rush index is -1; current index 6
+[Info   : Unity Log] Probability: 10; enemy type: Spring
+[Info   : Unity Log] enemy rush index is -1; current index 7
+[Info   : Unity Log] Probability: 9; enemy type: Puffer
+[Info   : Unity Log] enemy rush index is -1; current index 8
+[Info   : Unity Log] Probability: 0; enemy type: Jester
+[Info   : Unity Log] enemy rush index is -1; current index 9
+[Info   : Unity Log] Probability: 3; enemy type: Nutcracker
+[Info   : Unity Log] enemy rush index is -1; current index 10
+[Info   : Unity Log] Probability: 9; enemy type: Maneater
+[Info   : Unity Log] enemy rush index is -1; current index 11
+[Info   : Unity Log] Probability: 50; enemy type: RollingGiant
+[Info   : Unity Log] ADDING ENEMY #2: Hoarding bug
+[Info   : Unity Log] Adding 1 to power level, enemy: Hoarding bug
+[Info   :ReservedItemSlotCore-2.0.53] [VERBOSE] Unfocusing reserved hotbar slots. NewIndex: 0 OldIndex: 4 ReservedStartIndex: 4
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Triggering animated object trigger bool: setting to True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Triggering animated object trigger bool: setting to True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] soundtype: 0; lastSound: 0
+[Info   : Unity Log] adding to sound probabilities list; array length: 13
+[Info   : Unity Log] 13
+[Info   : Unity Log] 9
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Found enemy vent which has its time up: VentEntrance(Clone). Spawning Hoarding bug from vent.
+[Info   : Unity Log] Spawned enemy from vent
+[Info   :Starlancer AI Fix] The Enemy Whitelist contains: Blob, Butler, Centipede, Crawler, Flowerman, HoarderBug, Nutcracker, SandSpider.
+[Info   :Starlancer AI Fix] Adding IVisibleThreat component to HoarderBug(Clone).
+[Info   : Unity Log] gobjectsin scnee!! : 25
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Found enemy vent which has its time up: VentEntrance(Clone). Spawning Hoarding bug from vent.
+[Info   : Unity Log] Spawned enemy from vent
+[Info   :Starlancer AI Fix] The Enemy Whitelist contains: Blob, Butler, Centipede, Crawler, Flowerman, HoarderBug, Nutcracker, SandSpider.
+[Info   :Starlancer AI Fix] Adding IVisibleThreat component to HoarderBug(Clone).
+[Info   : Unity Log] gobjectsin scnee!! : 25
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   :RugbugRedfern.SkinwalkerMod] HoarderBug(Clone) played voice line no (too far away) 188.5687
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Setting target object and going towards it.
+[Info   : Unity Log] HoarderBug(Clone): Abandoned current search and returning to nest empty-handed
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Found enemy vent which has its time up: VentEntrance(Clone). Spawning Bunker Spider from vent.
+[Info   : Unity Log] Spawned enemy from vent
+[Info   :Starlancer AI Fix] The Enemy Whitelist contains: Blob, Butler, Centipede, Crawler, Flowerman, HoarderBug, Nutcracker, SandSpider.
+[Info   :Starlancer AI Fix] Adding IVisibleThreat component to SandSpider(Clone).
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   : Unity Log] HoarderBug(Clone): i found an object but cannot reach it (or it has been taken by another bug): MetalSheet(Clone)
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled SandSpider(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Spawned enemy: MouthDog
+[Info   : Unity Log] Spawned enemy: Baboon hawk
+[Info   : Unity Log] Spawned enemy: Baboon hawk
+[Info   : Unity Log] enemy rush index is -1; current index 0
+[Info   : Unity Log] Probability: 38; enemy type: Centipede
+[Info   : Unity Log] enemy rush index is -1; current index 2
+[Info   : Unity Log] Probability: 36; enemy type: Hoarding bug
+[Info   : Unity Log] enemy rush index is -1; current index 3
+[Info   : Unity Log] Probability: 53; enemy type: Flowerman
+[Info   : Unity Log] enemy rush index is -1; current index 4
+[Info   : Unity Log] Probability: 73; enemy type: Crawler
+[Info   : Unity Log] enemy rush index is -1; current index 5
+[Info   : Unity Log] Probability: 14; enemy type: Blob
+[Info   : Unity Log] enemy rush index is -1; current index 6
+[Info   : Unity Log] Probability: 10; enemy type: Spring
+[Info   : Unity Log] enemy rush index is -1; current index 7
+[Info   : Unity Log] Probability: 9; enemy type: Puffer
+[Info   : Unity Log] enemy rush index is -1; current index 8
+[Info   : Unity Log] Probability: 0; enemy type: Jester
+[Info   : Unity Log] enemy rush index is -1; current index 9
+[Info   : Unity Log] Probability: 3; enemy type: Nutcracker
+[Info   : Unity Log] enemy rush index is -1; current index 10
+[Info   : Unity Log] Probability: 9; enemy type: Maneater
+[Info   : Unity Log] enemy rush index is -1; current index 11
+[Info   : Unity Log] Probability: 49; enemy type: RollingGiant
+[Info   : Unity Log] ADDING ENEMY #4: Crawler
+[Info   : Unity Log] Adding 3 to power level, enemy: Crawler
+[Info   : Unity Log] enemy rush index is -1; current index 0
+[Info   : Unity Log] Probability: 38; enemy type: Centipede
+[Info   : Unity Log] enemy rush index is -1; current index 2
+[Info   : Unity Log] Probability: 36; enemy type: Hoarding bug
+[Info   : Unity Log] enemy rush index is -1; current index 3
+[Info   : Unity Log] Probability: 53; enemy type: Flowerman
+[Info   : Unity Log] enemy rush index is -1; current index 4
+[Info   : Unity Log] Probability: 73; enemy type: Crawler
+[Info   : Unity Log] enemy rush index is -1; current index 5
+[Info   : Unity Log] Probability: 14; enemy type: Blob
+[Info   : Unity Log] enemy rush index is -1; current index 6
+[Info   : Unity Log] Probability: 10; enemy type: Spring
+[Info   : Unity Log] enemy rush index is -1; current index 7
+[Info   : Unity Log] Probability: 9; enemy type: Puffer
+[Info   : Unity Log] enemy rush index is -1; current index 8
+[Info   : Unity Log] Probability: 0; enemy type: Jester
+[Info   : Unity Log] enemy rush index is -1; current index 9
+[Info   : Unity Log] Probability: 3; enemy type: Nutcracker
+[Info   : Unity Log] enemy rush index is -1; current index 10
+[Info   : Unity Log] Probability: 9; enemy type: Maneater
+[Info   : Unity Log] enemy rush index is -1; current index 11
+[Info   : Unity Log] Probability: 49; enemy type: RollingGiant
+[Info   : Unity Log] ADDING ENEMY #5: Blob
+[Info   : Unity Log] Adding 1 to power level, enemy: Blob
+[Info   : Unity Log] Got spider web raycast; end point: (-25.01, -218.80, 79.90); 3.164008
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled BaboonHawkEnemy(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled BaboonHawkEnemy(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled BaboonHawkEnemy(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled BaboonHawkEnemy(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled MouthDog(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled SandSpider(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Threat type : EyelessDog; threat level: 4 ; with distance: 0.4224467
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   :RugbugRedfern.SkinwalkerMod] HoarderBug(Clone) played voice line no (too far away) 169.3077
+[Info   : Unity Log] Got spider web raycast; end point: (-37.48, -215.05, 76.82); 5.752358
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled BaboonHawkEnemy(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled BaboonHawkEnemy(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled BaboonHawkEnemy(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled BaboonHawkEnemy(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled MouthDog(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled SandSpider(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled HoarderBug(Clone) True
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled Blob(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled DocileLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   :RugbugRedfern.SkinwalkerMod] IsEnemyEnabled RedLocustBees(Clone) False
+[Info   : Unity Log] Leaving current lobby
+[Info   : Unity Log] Disconnecting and setting networkobjects to destroy with owner
+[Info   :Rolling Giant] [RandomlyMoveWhileLooking]: moveSpeed: 6, moveAcceleration: 2, moveDeceleration: 0.5, rotateToLookAtPlayer: True, delayBeforeLookingAtPlayer: 2, lookAtPlayerDuration: 3, waitTimeMin: 1, waitTimeMax: 3, randomMoveTimeMin: 1, randomMoveTimeMax: 3, lookTimeBeforeAgro: 0
+[Info   :Rolling Giant] Resetting all rolling giants!
+[Message:Rolling Giant] Reverting sync
+[Info   : Unity Log] Shutting down and disconnecting from server. Is host?: True
+[Info   : Unity Log] Disconnect callback called
+[Info   : Unity Log] Is server: True; ishost: True; isConnectedClient: False
+[Info   : Unity Log] Disconnect callback called in gamenetworkmanager; disconnecting clientId: 0
+[Info   : Unity Log] Disconnect callback called for local client; ignoring.
+[Info   :Starlancer AI Fix] BaboonHawkEnemy(Clone) from the exterior enemy list has died; 
+Previous exterior power level is 4
+[Info   :Starlancer AI Fix] Removing BaboonHawkEnemy(Clone)'s power (0.5) from the RoundManager; 
+Current exterior power level is 3.5
+[Info   :Starlancer AI Fix] BaboonHawkEnemy(Clone) from the exterior enemy list has died; 
+Previous exterior power level is 3.5
+[Info   :Starlancer AI Fix] Removing BaboonHawkEnemy(Clone)'s power (0.5) from the RoundManager; 
+Current exterior power level is 3
+[Info   :Starlancer AI Fix] BaboonHawkEnemy(Clone) from the exterior enemy list has died; 
+Previous exterior power level is 3
+[Info   :Starlancer AI Fix] Removing BaboonHawkEnemy(Clone)'s power (0.5) from the RoundManager; 
+Current exterior power level is 2.5
+[Info   :Starlancer AI Fix] BaboonHawkEnemy(Clone) from the exterior enemy list has died; 
+Previous exterior power level is 2.5
+[Info   :Starlancer AI Fix] Removing BaboonHawkEnemy(Clone)'s power (0.5) from the RoundManager; 
+Current exterior power level is 2
+[Info   :Starlancer AI Fix] MouthDog(Clone) from the exterior enemy list has died; 
+Previous exterior power level is 2
+[Info   :Starlancer AI Fix] Removing MouthDog(Clone)'s power (2) from the RoundManager; 
+Current exterior power level is 0
+[Info   :Starlancer AI Fix] SandSpider(Clone) from the interior enemy list has died; 
+Previous interior power level is 9
+[Info   :Starlancer AI Fix] Removing SandSpider(Clone)'s power (2) from the RoundManager; 
+Current interior power level is 7
+[Info   :Starlancer AI Fix] HoarderBug(Clone) from the interior enemy list has died; 
+Previous interior power level is 7
+[Info   :Starlancer AI Fix] Removing HoarderBug(Clone)'s power (1) from the RoundManager; 
+Current interior power level is 6
+[Info   :Starlancer AI Fix] HoarderBug(Clone) from the interior enemy list has died; 
+Previous interior power level is 6
+[Info   :Starlancer AI Fix] Removing HoarderBug(Clone)'s power (1) from the RoundManager; 
+Current interior power level is 5
+[Info   :Starlancer AI Fix] Blob(Clone) from the interior enemy list has died; 
+Previous interior power level is 5
+[Info   :Starlancer AI Fix] Removing Blob(Clone)'s power (1) from the RoundManager; 
+Current interior power level is 4
+[Info   :Starlancer AI Fix] DocileLocustBees(Clone) from the daytime enemy list has died; 
+Previous daytime power level is 3
+[Info   :Starlancer AI Fix] Removing DocileLocustBees(Clone)'s power (1) from the RoundManager; 
+Current daytime power level is 2
+[Info   :Starlancer AI Fix] RedLocustBees(Clone) from the daytime enemy list has died; 
+Previous daytime power level is 2
+[Info   :Starlancer AI Fix] Removing RedLocustBees(Clone)'s power (1) from the RoundManager; 
+Current daytime power level is 1
+[Info   :Starlancer AI Fix] RedLocustBees(Clone) from the daytime enemy list has died; 
+Previous daytime power level is 1
+[Info   :Starlancer AI Fix] Removing RedLocustBees(Clone)'s power (1) from the RoundManager; 
+Current daytime power level is 0
+[Info   : Unity Log] Interact trigger destroying! name: EntranceTeleportA(Clone)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: SteamValve(Clone)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: EntranceTeleportB(Clone)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: BreakerSwitch1
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: BreakerSwitch2
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: BreakerSwitch3
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: BreakerSwitch4
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: BreakerSwitch5
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: PowerBoxDoor
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: EntranceTeleportB(Clone)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: EntranceTeleportB(Clone)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: SteamValve(Clone)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: SteamValve(Clone)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: ChangableSuit(Clone)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Resetting unlockables list!
+[Info   : Unity Log] Scene manager is null
+[Info   :RugbugRedfern.SkinwalkerMod] SkinwalkerNetworkManager OnDestroy
+[Info   : Unity Log] Player leave web called
+[Info   : Unity Log] Player leave web called
+[Info   : Unity Log] Interact trigger destroying! name: EntranceTeleportB
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: EntranceTeleportA
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: EntranceTeleportC
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: EntranceTeleportD
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Terminal disabled, disabling ESC key listener
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube (1)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube (2)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube (3)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: LadderTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: LadderTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: LadderTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: TerminalScript
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: StartGameLever
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Trigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube (2)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube (2)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube (2)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube (3)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: LightSwitch
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: MagnetLever
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] DISABLING connection callbacks in round manager
+[Info   : Unity Log] Interact trigger destroying! name: StoryLogCollectable (3)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Trigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: Cube
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (1)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (2)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (3)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (1)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (1)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (1)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Interact trigger destroying! name: KillTrigger (2)
+[Info   : Unity Log] lockedPlayer null?: True
+[Info   : Unity Log] Returning week num: 98
+[Info   : Unity Log] week num: 98
+[Info   :RugbugRedfern.SkinwalkerMod] Audio folder not present. Don't worry about it, it will be created automatically when you play with friends. (C:/Program Files (x86)/Steam/steamapps/common/Lethal Company/Lethal Company_Data\..\Dissonance_Diagnostics)
+[Info   : Unity Log] unsubscribing from steam callbacks
